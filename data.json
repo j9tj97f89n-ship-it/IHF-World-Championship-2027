@@ -1,5 +1,5 @@
 {
-  "updated": "26.12.2026 · Entwurf 2",
+  "updated": "26.12.2026 · Entwurf 3",
   "cities": {
     "MAG": {
       "name": "Magdeburg",
@@ -308,6 +308,11 @@
     }
   ],
   "updates": [
+    {
+      "date": "26.12.2026",
+      "title": "QR-Code vorbereitet",
+      "text": "QR-Code für die geplante GitHub-Pages-Adresse ergänzt. Veröffentlichung steht noch aus."
+    },
     {
       "date": "26.12.2026",
       "title": "Bekleidungsfarben ergänzt",

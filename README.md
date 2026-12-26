@@ -31,3 +31,7 @@ Nach Commit der Datei aktualisiert GitHub Pages die veröffentlichte Seite. Eine
 - Arena-Adresse: https://caluma.jobs/messen-events/hotels/dorint-herrenkrug-parkhotel-magdeburg/
 
 **Hinweis:** Dieses Dashboard ist eine vorbereitete Arbeitsversion, kein offizielles IHF-Veröffentlichungsportal.
+
+## QR-Code
+
+Der QR-Code verweist auf die geplante Adresse https://j9tj97f89n-ship-it.github.io/ihf-wm-2027-dashboard/ . Diese ist erst nach Veröffentlichung unter dem vorgesehenen Repository-Namen gültig. Bei abweichender Adresse den QR-Code und den Link in `index.html` aktualisieren.

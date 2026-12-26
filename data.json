@@ -1,5 +1,5 @@
 {
-  "updated": "26.12.2026 · Entwurf 3",
+  "updated": "26.12.2026 · Entwurf 4",
   "cities": {
     "MAG": {
       "name": "Magdeburg",
@@ -12,7 +12,23 @@
         "name": "GETEC Arena",
         "address": "Berliner Chaussee 32, 39114 Magdeburg"
       },
-      "note": "Hotel: vom Hauptbahnhof ca. 6 km, Bahnhof Herrenkrug ca. 900 m. Mit dem Auto über B1 und Herrenkrugstraße/Herrenkrug-Allee. Konkrete Transfers und Shuttlezeiten folgen."
+      "note": "Hotel: Hauptbahnhof ca. 6 km, Bahnhof Herrenkrug ca. 900 m. B1 / Herrenkrugstraße / Herrenkrug-Allee. Transferdetails folgen.",
+      "matchDays": [
+        "13.01.2027",
+        "14.01.2027",
+        "15.01.2027",
+        "16.01.2027",
+        "17.01.2027",
+        "18.01.2027",
+        "20.01.2027",
+        "21.01.2027",
+        "22.01.2027",
+        "23.01.2027",
+        "24.01.2027",
+        "25.01.2027",
+        "28.01.2027"
+      ],
+      "stage": "Vorrunde · Gruppen F und H; President’s Cup"
     },
     "HAN": {
       "name": "Hannover",
@@ -21,10 +37,19 @@
         "address": ""
       },
       "arena": {
-        "name": "",
+        "name": "ZAG Arena",
         "address": ""
       },
-      "note": "Hotel, Halle und Anreisedetails folgen."
+      "note": "Hotel, Halle und Anreisedetails folgen.",
+      "matchDays": [
+        "20.01.2027",
+        "21.01.2027",
+        "22.01.2027",
+        "23.01.2027",
+        "24.01.2027",
+        "25.01.2027"
+      ],
+      "stage": "Hauptrunde · Gruppen III und IV"
     },
     "KIE": {
       "name": "Kiel",
@@ -33,10 +58,19 @@
         "address": ""
       },
       "arena": {
-        "name": "",
+        "name": "MERKUR Ostseehalle",
         "address": ""
       },
-      "note": "Hotel, Halle und Anreisedetails folgen."
+      "note": "Hotel, Halle und Anreisedetails folgen.",
+      "matchDays": [
+        "13.01.2027",
+        "14.01.2027",
+        "15.01.2027",
+        "16.01.2027",
+        "17.01.2027",
+        "18.01.2027"
+      ],
+      "stage": "Vorrunde · Gruppen E und G"
     },
     "COL": {
       "name": "Köln",
@@ -45,10 +79,23 @@
         "address": ""
       },
       "arena": {
-        "name": "",
+        "name": "LANXESS arena",
         "address": ""
       },
-      "note": "Hotel, Halle und Anreisedetails folgen."
+      "note": "Hotel, Halle und Anreisedetails folgen.",
+      "matchDays": [
+        "20.01.2027",
+        "21.01.2027",
+        "22.01.2027",
+        "23.01.2027",
+        "24.01.2027",
+        "25.01.2027",
+        "26.01.2027",
+        "27.01.2027",
+        "29.01.2027",
+        "31.01.2027"
+      ],
+      "stage": "Hauptrunde · Gruppen I und II; Finalrunde"
     },
     "MUC": {
       "name": "München",
@@ -57,10 +104,19 @@
         "address": ""
       },
       "arena": {
-        "name": "",
+        "name": "SAP Garden",
         "address": ""
       },
-      "note": "Hotel, Halle und Anreisedetails folgen."
+      "note": "Hotel, Halle und Anreisedetails folgen.",
+      "matchDays": [
+        "13.01.2027",
+        "14.01.2027",
+        "15.01.2027",
+        "16.01.2027",
+        "17.01.2027",
+        "18.01.2027"
+      ],
+      "stage": "Vorrunde · Gruppen A und C"
     },
     "STU": {
       "name": "Stuttgart",
@@ -69,10 +125,19 @@
         "address": ""
       },
       "arena": {
-        "name": "",
+        "name": "Porsche-Arena",
         "address": ""
       },
-      "note": "Hotel, Halle und Anreisedetails folgen."
+      "note": "Hotel, Halle und Anreisedetails folgen.",
+      "matchDays": [
+        "13.01.2027",
+        "14.01.2027",
+        "15.01.2027",
+        "16.01.2027",
+        "17.01.2027",
+        "18.01.2027"
+      ],
+      "stage": "Vorrunde · Gruppen B und D"
     },
     "FRA": {
       "name": "Frankfurt",
@@ -308,6 +373,11 @@
     }
   ],
   "updates": [
+    {
+      "date": "26.12.2026",
+      "title": "Spieltage und TD-Zuordnung ergänzt",
+      "text": "Offizielle Spieltage und Hallennamen der sechs Spielorte ergänzt. TD-Namen je Phase und Spielort aus IHF Information Letter #3."
+    },
     {
       "date": "26.12.2026",
       "title": "QR-Code vorbereitet",

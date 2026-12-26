@@ -35,3 +35,7 @@ Nach Commit der Datei aktualisiert GitHub Pages die veröffentlichte Seite. Eine
 ## QR-Code
 
 Der QR-Code verweist auf die geplante Adresse https://j9tj97f89n-ship-it.github.io/ihf-wm-2027-dashboard/ . Diese ist erst nach Veröffentlichung unter dem vorgesehenen Repository-Namen gültig. Bei abweichender Adresse den QR-Code und den Link in `index.html` aktualisieren.
+
+## Spieltage
+
+`cities[ORT].matchDays` enthält die Spieltage. `stage` beschreibt die Phase. Quelle: offizieller WM-Spielplan https://handball2027.com/de/wm-spielplan-modus und die dort verlinkte PDF. Für die exakte Spielansetzung stets den aktuellen Spielplan konsultieren; IHF kann Termine ändern.

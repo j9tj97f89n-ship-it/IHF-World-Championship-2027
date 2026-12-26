@@ -1,5 +1,5 @@
 {
-  "updated": "26.12.2026 · Entwurf 1",
+  "updated": "26.12.2026 · Entwurf 2",
   "cities": {
     "MAG": {
       "name": "Magdeburg",
@@ -310,8 +310,55 @@
   "updates": [
     {
       "date": "26.12.2026",
+      "title": "Bekleidungsfarben ergänzt",
+      "text": "Shirtfarben nach IHF Clothing Schedule: Dunkelblau, Grau und Weiß im dreitägigen Wechsel."
+    },
+    {
+      "date": "26.12.2026",
       "title": "Dashboard-Grundstruktur erstellt",
       "text": "Magdeburg als Master angelegt. Lehrgangstage und Delegiertengruppen vorbereitet. Weitere Hotels, Hallen und Zeiten folgen."
     }
-  ]
+  ],
+  "clothing": {
+    "1": {
+      "color": "Dunkelblau",
+      "hex": "#14254f",
+      "days": [
+        10,
+        13,
+        16,
+        19,
+        22,
+        25,
+        28,
+        31
+      ]
+    },
+    "2": {
+      "color": "Grau",
+      "hex": "#b8b8b8",
+      "days": [
+        11,
+        14,
+        17,
+        20,
+        23,
+        26,
+        29
+      ]
+    },
+    "3": {
+      "color": "Weiß",
+      "hex": "#ffffff",
+      "days": [
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30
+      ]
+    }
+  }
 }
